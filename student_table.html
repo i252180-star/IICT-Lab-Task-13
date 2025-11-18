@@ -1,0 +1,94 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <title>
+        Student Records
+    </title>
+
+
+    <h2 style="text-align: center;">Student Information Table</h2>
+
+
+    <table style="width: 80%; margin: auto; border: 2px solid black; border-collapse: collapse;">
+        <tr>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">Student ID</th>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">Name</th>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">Age</th>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">Gender</th>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">Marks</th>
+        <th style="background-color: #285b9e; color: white; font-size: 16px; padding: 10px;">City</th>
+        </tr>
+
+        <tr>
+        <td style="padding: 8px; text-align: center;">S001</td>
+        <td style="padding: 8px; text-align: center;">Ali Raza</td>
+        <td style="padding: 8px; text-align: center;">20</td>
+        <td style="padding: 8px; text-align: center;">Male</td>
+        <td style="padding: 8px; text-align: center;">460</td>
+        <td style="padding: 8px; text-align: center;">Lahore</td>
+        </tr>
+        <tr>
+        <td style="padding: 8px; text-align: center;">S002</td>
+        <td style="padding: 8px; text-align: center;">Sara Khan</td>
+        <td style="padding: 8px; text-align: center;">21</td>
+        <td style="padding: 8px; text-align: center;">Female</td>
+        <td style="padding: 8px; text-align: center;">480</td>
+        <td style="padding: 8px; text-align: center;">Islamabad</td>
+        </tr>
+        <tr>
+        <td style="padding: 8px; text-align: center;">S003</td>
+        <td style="padding: 8px; text-align: center;">Zain Ahmed</td>
+        <td style="padding: 8px; text-align: center;">22</td>
+        <td style="padding: 8px; text-align: center;">Male</td>
+        <td style="padding: 8px; text-align: center;">450</td>
+        <td style="padding: 8px; text-align: center;">Karachi</td>
+        </tr>
+        <tr>
+        <td style="padding: 8px; text-align: center;">S004</td>
+        <td style="padding: 8px; text-align: center;">Hira Fatima</td>
+        <td style="padding: 8px; text-align: center;">19</td>
+        <td style="padding: 8px; text-align: center;">Female</td>
+        <td style="padding: 8px; text-align: center;">470</td>
+        <td style="padding: 8px; text-align: center;">Peshawar</td>
+        </tr>
+        <tr>
+        <td style="padding: 8px; text-align: center;">S005</td>
+        <td style="padding: 8px; text-align: center;">Bilal Shah</td>
+        <td style="padding: 8px; text-align: center;">23</td>
+        <td style="padding: 8px; text-align: center;">Male</td>
+        <td style="padding: 8px; text-align: center;">495</td>
+        <td style="padding: 8px; text-align: center;">Faisalabad</td>
+        </tr>
+    </table>
+
+
+    <div style="text-align: center; margin-top: 30px;">
+    <button onclick="showStudentInfo()" style="padding:10px 20px;">Show Student Info</button>
+    <button onclick="showLabInfo()" style="padding:10px 20px;">Show Lab Info</button>
+    <button onclick="customAlert()" style="padding:10px 20px;">Custom Alert</button>
+    </div>
+
+
+    <script>
+    function showStudentInfo() {
+        console.log("Displaying student information...");
+        window.alert("This webpage displays student records in an HTML table.");
+    }
+
+    function showLabInfo() {
+        console.log("Displaying lab information...");
+        window.alert("Lab 13 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+
+    function customAlert() {
+        window.alert("Hi! Hassaan");
+    }
+    </script>
+
+
+</body>
+</html>
